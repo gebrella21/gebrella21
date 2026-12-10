@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hello, I'm Birke 👋
 
-<!--
-**gebrella21/gebrella21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering Student | Aspiring Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an Electrical Engineering student interested in technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 Electrical Engineering student.
+
+
+
+## Connect
+
+- GitHub: https://github.com/gebrella21
+
+*Learning, building, and growing through engineering and technology.*
+
+
+
